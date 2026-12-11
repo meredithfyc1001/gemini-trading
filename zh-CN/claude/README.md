@@ -3,20 +3,20 @@
 > [!NOTE]
 > 本页由英文原文翻译而来。如有出入，以[英文原文](../../claude/README.md)为准。
 
-# 🤖 用 Claude 做交易
+# 🤖 用 Gemini 做交易
 
-如何把 Claude（对话）和 Claude Code（智能体编程）当作你的**导师**、**研究助手**、**量化开发者**和**挑剔的风险经理**，并且保证安全。
+如何把 Gemini（对话）和 Gemini CLI / Antigravity（智能体编程）当作你的**导师**、**研究助手**、**量化开发者**和**挑剔的风险经理**，并且保证安全。
 
 | 页面 | 内容 |
 |---|---|
-| [🚀 入门](getting-started.md) | Claude 与 Claude Code 的区别、安装、第一次会话、项目设置 |
-| [💬 100 个可复制的提示词](prompts.md) | 学习、研究、编程、回测、风险、交易日志，每个一键直达 |
+| [🚀 入门](getting-started.md) | Gemini 与 Gemini CLI / Antigravity 的区别、配置、第一次会话、项目设置 |
+| [💬 100 个可复制的提示词](prompts.md) | 学习、研究、编程、回测、风险、交易日志，可直接复制发送 |
 | [🔁 研究工作流](workflows.md) | 想法 → 规格 → 回测 → 滚动前推 → 审核 → 模拟盘 → 实盘 |
 | [🧩 MCP 服务器、技能与智能体](mcp-skills-agents.md) | 最好的数据、券商和研究工具，精选自 [quants.md](https://quants.md) |
-| [🛡️ 安全护栏](guardrails.md) | 在*你*允许之前，让 Claude 只做模拟交易 |
-| [📄 CLAUDE.md 模板](templates/CLAUDE.md) | 交易研究仓库的即用型项目说明 |
+| [🛡️ 安全护栏](guardrails.md) | 在*你*允许之前，让 Gemini 只做模拟交易 |
+| [📄 GEMINI.md 模板](templates/CLAUDE.md) | 交易研究仓库的即用型项目说明 |
 
-## Claude 擅长什么（以及不擅长什么）
+## Gemini 擅长什么（以及不擅长什么）
 
 | ✅ 擅长 | ⚠️ 需谨慎 | ❌ 不要 |
 |---|---|---|
@@ -26,20 +26,20 @@
 | 扮演挑剔的审核员审查你的结果 | 对策略过于自信的说法，所以请它从反方论证 | 因为代码「看起来没问题」就跳过模拟盘 |
 | 构建仪表盘、日志、报告 | | |
 
-## 本仓库已为 Claude 准备就绪
+## 本仓库已为 Gemini 准备就绪
 
-- **每一页**都有 **Ask Claude** 按钮，点击即可打开预填好提示词的 claude.ai。
-- **在 Claude Code 中打开本仓库**，你会得到自定义斜杠命令：
+- **每一页**都提供可直接复制发给 Gemini 的中文提示词。
+- **在 Gemini / Antigravity 中打开本仓库**，即可直接使用自定义斜杠命令（定义于 `.agent/workflows/`）：
 
 | 命令 | 作用 |
 |---|---|
-| `/learn` | 私人导师：评估你的水平，陪你走完学习路线 |
-| `/explain <strategy>` | 用数字例子和小测验简单讲解任何策略页面 |
-| `/backtest <idea>` | 用 `code/qtlib.py` 把想法变成规格和诚实的回测 |
-| `/quiz <topic>` | 任意主题的面试式测验，一次一题 |
-| `/critique <file>` | 对回测或策略进行不留情面的量化审查 |
+| `/learn` | 私人导师：评估你的水平，陪你走完中文学习路线 |
+| `/explain <策略名>` | 用数字例子和小测验简单讲解任何策略页面 |
+| `/backtest <想法>` | 用 `code/qtlib.py` 把想法变成规格和诚实的回测 |
+| `/quiz <主题>` | 任意主题的面试式测验，一次一题 |
+| `/critique <文件>` | 对回测或策略进行不留情面的量化审查 |
 
-[![Open in Claude Code](https://img.shields.io/badge/Open_in_Claude_Code-→-191919?style=for-the-badge&logo=claude&logoColor=D97757)](https://claude.ai/code/new?q=%E9%98%85%E8%AF%BB%20CLAUDE.md%20%E5%92%8C%20zh-CN%2Fclaude%2FREADME.md%EF%BC%8C%E7%84%B6%E5%90%8E%E5%92%8C%E6%88%91%E4%B8%80%E8%B5%B7%E8%BF%90%E8%A1%8C%20%2Flearn%E3%80%82%E5%85%88%E4%B8%80%E6%AC%A1%E4%B8%80%E4%B8%AA%E5%9C%B0%E9%97%AE%E6%88%91%E5%9C%A8%E6%95%B0%E5%AD%A6%E3%80%81%E7%BC%96%E7%A8%8B%E5%92%8C%E5%B8%82%E5%9C%BA%E6%96%B9%E9%9D%A2%E7%9A%84%E5%BD%93%E5%89%8D%E6%B0%B4%E5%B9%B3%E3%80%82%E8%AF%B7%E7%94%A8%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E5%9B%9E%E7%AD%94%E3%80%82&repo=RitOnchain%2Fawesome-claude-trading)
+> **Gemini 入门提示词：** 阅读 `GEMINI.md` 和 `zh-CN/claude/README.md`，然后和我一起运行 `/learn`。先一次一个地问我在数学、编程和市场方面的当前水平。请用简体中文回答。
 
 ## 更进一步
 
@@ -55,7 +55,7 @@
 
 <div align="center">
 
-**[🗺️ 学习路线](../learning-map/README.md)** · **[🏠 首页](../../README.zh-CN.md)** · **[📈 策略](../strategies/README.md)** · **[🤖 用 Claude 做交易](README.md)**
+**[🗺️ 学习路线](../learning-map/README.md)** · **[🏠 首页](../../README.zh-CN.md)** · **[📈 策略](../strategies/README.md)** · **[🤖 用 Gemini 做交易](README.md)**
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-claude-trading?style=flat-square&label=Star&logo=github)](https://github.com/RitOnchain/awesome-claude-trading)
 

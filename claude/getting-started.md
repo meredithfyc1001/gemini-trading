@@ -1,26 +1,26 @@
-<sub>[Claude for trading](README.md)</sub>
+<sub>[Gemini for trading](README.md)</sub>
 
-# 🚀 Getting started with Claude for trading
+# 🚀 Getting started with Gemini for trading
 
-## Claude vs Claude Code
+## Gemini vs Gemini CLI / Antigravity
 
-| | **Claude** (claude.ai, desktop, mobile) | **Claude Code** (terminal, desktop, web) |
+| | **Gemini** (gemini.google.com, mobile) | **Gemini CLI / Antigravity** (terminal, IDE, desktop) |
 |---|---|---|
 | Best for | Learning, explaining, planning, quick analysis | Building and running code in a project |
 | Reads your files | Uploads you attach | Your whole repo |
 | Runs code | In its sandbox for analysis | On your machine / cloud environment, with your permission |
-| Connects to tools | Connectors | MCP servers, skills, hooks, subagents, slash commands |
-| In this repo | **Ask Claude** buttons | **Open in Claude Code** buttons + `/learn` `/explain` `/backtest` `/quiz` `/critique` |
+| Connects to tools | Extensions | MCP servers, skills, hooks, subagents, slash commands |
+| In this repo | Copy-paste prompts | `.agent/workflows/` commands: `/learn` `/explain` `/backtest` `/quiz` `/critique` |
 
-## Step 1: Learn with Claude (2 minutes)
+## Step 1: Learn with Gemini (2 minutes)
 
-Click any **Ask Claude** button in this repo. It opens a new chat with the prompt filled in. Read it, edit it to your situation, send.
+Copy any prompt in this repo into Gemini, edit it to your situation, and send:
 
-[![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=You%20are%20my%20quant%20trading%20tutor.%20Before%20teaching%20anything%2C%20ask%20me%203%20questions%20one%20at%20a%20time%20about%20my%20background.%20Then%20explain%20what%20systematic%20trading%20is%20using%20an%20example%20from%20the%20market%20I%20care%20most%20about%2C%20and%20end%20with%20a%205-question%20quiz.)
+> **Starter prompt for Gemini:** You are my quant trading tutor. Before teaching anything, ask me 3 questions one at a time about my background. Then explain what systematic trading is using an example from the market I care most about, and end with a 5-question quiz.
 
-## Step 2: Install Claude Code
+## Step 2: Set up Gemini CLI / Antigravity
 
-Follow the official guide at **[the Claude Code docs](https://code.claude.com/docs)** (installation, requirements and authentication change over time, so always use the official page). You can also use Claude Code on the web and in the Claude desktop app.
+Install Gemini CLI or open this repository in Antigravity following the official Google documentation (installation, requirements and authentication change over time, so always check the official guide).
 
 ## Step 3: Open this repo
 
@@ -28,20 +28,20 @@ Follow the official guide at **[the Claude Code docs](https://code.claude.com/do
 git clone https://github.com/RitOnchain/awesome-claude-trading
 cd awesome-claude-trading
 pip install -r code/requirements.txt
-claude
+gemini
 ```
 
-Then type `/learn`. Claude reads [CLAUDE.md](../CLAUDE.md), which tells it to act as your tutor and follow the honest-backtesting rules.
+Then type `/learn`. Gemini reads [GEMINI.md](../GEMINI.md), which tells it to act as your tutor and follow the honest-backtesting rules.
 
-Or skip the setup and use the cloud:
+Or paste this starter prompt into your Gemini agent session:
 
-[![Open in Claude Code](https://img.shields.io/badge/Open_in_Claude_Code-→-191919?style=for-the-badge&logo=claude&logoColor=D97757)](https://claude.ai/code/new?q=Read%20CLAUDE.md%2C%20README.md%20and%20learning-map%2FREADME.md.%20Act%20as%20my%20tutor%20and%20run%20the%20%2Flearn%20flow%3A%20ask%20my%20level%20one%20question%20at%20a%20time%2C%20then%20start%20Stage%201%20with%20me.&repo=RitOnchain%2Fawesome-claude-trading)
+> **Workspace prompt for Gemini:** Read `GEMINI.md`, `README.md` and `learning-map/README.md`. Act as my tutor and run the `/learn` flow: ask my level one question at a time, then start Stage 1 with me.
 
 ## Step 4: Start your own research project
 
 1. Create a new folder for your strategy research.
-2. Copy the **[CLAUDE.md template](templates/CLAUDE.md)** into it. It sets research rules Claude will follow (no look-ahead, costs, hold-out, paper-only).
-3. Copy `code/qtlib.py` in, or let Claude build your own engine.
+2. Copy the **[GEMINI.md template](templates/CLAUDE.md)** into it as `GEMINI.md`. It sets research rules Gemini will follow (no look-ahead, costs, hold-out, paper-only).
+3. Copy `code/qtlib.py` in, or let Gemini build your own engine.
 4. Add guardrails **before** any broker connection: [guardrails](guardrails.md).
 5. Add data tools: [MCP servers, skills & agents](mcp-skills-agents.md).
 
@@ -54,7 +54,7 @@ Follow the [research workflows](workflows.md): idea → spec → backtest → wa
 - **Ask for the plan first.** “Before coding, write the plan and wait for my OK.”
 - **Make it test itself.** “Run the script and show me the output”, not “write a script”.
 - **Ask it to disagree.** “What's the strongest argument this strategy doesn't work?”
-- **Keep a spec file.** Claude does better when the rules live in a file it can re-read.
+- **Keep a spec file.** Gemini does better when the rules live in a file it can re-read.
 - **Never paste secrets.** Use environment variables / `.env` files, and the [api-key-leak-guard hook](https://quants.md/hooks/api-key-leak-guard/).
 
 > [!TIP]
@@ -65,7 +65,7 @@ Follow the [research workflows](workflows.md): idea → spec → backtest → wa
 
 <div align="center">
 
-**[🗺️ Learning map](../learning-map/README.md)** · **[🏠 Home](../README.md)** · **[📈 Strategies](../strategies/README.md)** · **[🤖 Claude for trading](../claude/README.md)**
+**[🗺️ Learning map](../learning-map/README.md)** · **[🏠 Home](../README.md)** · **[📈 Strategies](../strategies/README.md)** · **[🤖 Gemini for trading](../claude/README.md)**
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-claude-trading?style=flat-square&label=Star&logo=github)](https://github.com/RitOnchain/awesome-claude-trading)
 

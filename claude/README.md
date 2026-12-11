@@ -1,17 +1,17 @@
-# 🤖 Claude for trading
+# 🤖 Gemini for trading
 
-How to use Claude (chat) and Claude Code (agentic coding) as your **tutor**, **research assistant**, **quant developer** and **skeptical risk manager**, safely.
+How to use Gemini (chat) and Gemini CLI / Antigravity (agentic coding) as your **tutor**, **research assistant**, **quant developer** and **skeptical risk manager**, safely.
 
 | Page | What's inside |
 |---|---|
-| [🚀 Getting started](getting-started.md) | Claude vs Claude Code, install, first session, project setup |
-| [💬 100 copy-paste prompts](prompts.md) | Learning, research, coding, backtesting, risk, journaling, one click each |
+| [🚀 Getting started](getting-started.md) | Gemini vs Gemini CLI / Antigravity, setup, first session, project setup |
+| [💬 100 copy-paste prompts](prompts.md) | Learning, research, coding, backtesting, risk, journaling, ready to copy |
 | [🔁 Research workflows](workflows.md) | Idea → spec → backtest → walk-forward → skeptic → paper → live |
 | [🧩 MCP servers, skills & agents](mcp-skills-agents.md) | The best data, broker and research tools, curated from [quants.md](https://quants.md) |
-| [🛡️ Guardrails](guardrails.md) | Keep Claude on paper until *you* say otherwise |
-| [📄 CLAUDE.md template](templates/CLAUDE.md) | Drop-in project instructions for a trading research repo |
+| [🛡️ Guardrails](guardrails.md) | Keep Gemini on paper until *you* say otherwise |
+| [📄 GEMINI.md template](templates/CLAUDE.md) | Drop-in project instructions for a trading research repo |
 
-## What Claude is great at (and what it isn't)
+## What Gemini is great at (and what it isn't)
 
 | ✅ Great at | ⚠️ Be careful | ❌ Don't |
 |---|---|---|
@@ -21,10 +21,10 @@ How to use Claude (chat) and Claude Code (agentic coding) as your **tutor**, **r
 | Playing hostile reviewer on your results | Over-confident strategy claims, so ask it to argue the other side | Skip paper trading because the code “looks right” |
 | Building dashboards, journals, reports | | |
 
-## This repo is Claude-ready
+## This repo is Gemini-ready
 
-- **Every page** has **Ask Claude** buttons that open claude.ai with a ready prompt.
-- **Open this repo in Claude Code** and you get custom slash commands:
+- **Every page** includes ready-to-use prompts you can paste into Gemini.
+- **Open this repo in Gemini / Antigravity** and you get custom slash commands (defined in `.agent/workflows/`):
 
 | Command | What it does |
 |---|---|
@@ -34,7 +34,7 @@ How to use Claude (chat) and Claude Code (agentic coding) as your **tutor**, **r
 | `/quiz <topic>` | Interview-style quiz on any topic, one question at a time |
 | `/critique <file>` | Hostile quant review of a backtest or strategy |
 
-[![Open in Claude Code](https://img.shields.io/badge/Open_in_Claude_Code-→-191919?style=for-the-badge&logo=claude&logoColor=D97757)](https://claude.ai/code/new?q=Read%20CLAUDE.md%20and%20claude%2FREADME.md%2C%20then%20run%20%2Flearn%20with%20me.%20Start%20by%20asking%20my%20current%20level%20in%20maths%2C%20coding%20and%20markets%2C%20one%20question%20at%20a%20time.&repo=RitOnchain%2Fawesome-claude-trading)
+> **Starter prompt for Gemini:** Read `GEMINI.md` and `claude/README.md`, then run `/learn` with me. Start by asking my current level in maths, coding and markets, one question at a time.
 
 ## Go further
 
@@ -50,7 +50,7 @@ How to use Claude (chat) and Claude Code (agentic coding) as your **tutor**, **r
 
 <div align="center">
 
-**[🗺️ Learning map](../learning-map/README.md)** · **[🏠 Home](../README.md)** · **[📈 Strategies](../strategies/README.md)** · **[🤖 Claude for trading](../claude/README.md)**
+**[🗺️ Learning map](../learning-map/README.md)** · **[🏠 Home](../README.md)** · **[📈 Strategies](../strategies/README.md)** · **[🤖 Gemini for trading](../claude/README.md)**
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-claude-trading?style=flat-square&label=Star&logo=github)](https://github.com/RitOnchain/awesome-claude-trading)
 

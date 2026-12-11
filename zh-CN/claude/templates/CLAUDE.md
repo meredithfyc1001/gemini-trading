@@ -1,9 +1,9 @@
-# CLAUDE.md：交易研究项目模板
+# GEMINI.md：交易研究项目模板
 
 <!--
-把本文件复制到你自己的策略研究项目根目录，并编辑方括号中的内容。
+把本文件复制到你自己的策略研究项目根目录并命名为 GEMINI.md，然后编辑方括号中的内容。
 模板来自 @RitOnchain 的 awesome-claude-trading：https://github.com/RitOnchain/awesome-claude-trading
-更多面向交易者的 Claude Code 组件：https://quants.md
+更多面向交易者的 Gemini / AI 编程智能体组件：https://quants.md
 -->
 
 ## 项目

@@ -1,9 +1,9 @@
-# CLAUDE.md: trading research project template
+# GEMINI.md: trading research project template
 
 <!--
-Copy this file into the root of your own strategy-research project and edit the brackets.
+Copy this file as GEMINI.md into the root of your own strategy-research project and edit the brackets.
 Template from awesome-claude-trading by @RitOnchain: https://github.com/RitOnchain/awesome-claude-trading
-More Claude Code components for traders: https://quants.md
+More Gemini / AI coding agent components for traders: https://quants.md
 -->
 
 ## Project
