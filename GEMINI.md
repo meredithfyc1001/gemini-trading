@@ -1,6 +1,6 @@
 # GEMINI.md：本仓库的 Gemini 协作指南
 
-本仓库是 **awesome-claude-trading**（已适配为中文 Gemini 工作流），是由 **@RitOnchain**（https://x.com/RitOnchain）制作的开源系统化 / 量化交易学习课程与工具箱。配套网站：**hft.md**（互动 3D 量化数学课程与公式）和 **quants.md**（面向交易者的 AI 编程智能体组件库）。
+本仓库是 **gemini-trading**（基于 **@RitOnchain**（https://x.com/RitOnchain）的 awesome-claude-trading 适配的中文 Gemini 量化交易学习课程与工具箱）。配套网站：**hft.md**（互动 3D 量化数学课程与公式）和 **quants.md**（面向交易者的 AI 编程智能体组件库）。
 
 ## 语言与文档约定（默认规则）
 
